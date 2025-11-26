@@ -1,0 +1,9 @@
+{
+  "runtimeOptions": {
+    "additionalProbingPaths": [
+      "C:\\Users\\13487\\.dotnet\\store\\|arch|\\|tfm|",
+      "C:\\Users\\13487\\.nuget\\packages",
+      "D:\\ruanjian\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+    ]
+  }
+}
